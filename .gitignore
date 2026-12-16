@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vercel/
+scripts/mupat_raw.json
